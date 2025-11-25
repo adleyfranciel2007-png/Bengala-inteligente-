@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bengala Inteligente - Banner</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --accent:#06b6d4;
+      --accent-2:#22c55e;
+      --text:#e6eef6;
+      --muted:#9aa6b2;
+      --font:Inter, Arial, sans-serif;
+    }
+
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      font-family:var(--font);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .wrap{display:flex;justify-content:center;padding:40px 20px;}
+
+    .banner{
+      max-width:1100px;
+      width:100%;
+      background:#111827;
+      padding:28px;
+      border-radius:14px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.6);
+      display:grid;
+      grid-template-columns:1fr 360px;
+      gap:20px;
+      align-items:center;
+    }
+
+    .hero h1{font-size:36px;margin:0 0 8px}
+    .hero p{color:var(--muted);margin:0 0 14px}
+
+    .controls{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      background:var(--accent);
+      color:#042a2a;
+      padding:10px 14px;
+      border-radius:10px;
+      border:none;
+      cursor:pointer;
+      font-weight:700;
+    }
+    .btn.ghost{
+      background:transparent;
+      border:1px solid rgba(255,255,255,0.06);
+      color:var(--text);
+    }
+
+    .visual{
+      background:#1e293b;
+      border-radius:12px;
+      height:220px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:18px;
+      text-align:center;
+    }
+    .visual h2{margin:0;font-size:20px}
+    .visual p{margin:10px 0 0;color:var(--muted);line-height:1.5}
+
+    section{
+      max-width:900px;
+      margin:40px auto;
+      padding:22px;
+      background:#0f1729;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,0.02);
+    }
+    section h2{margin-top:0}
+    pre{background:rgba(255,255,255,0.03);padding:12px;border-radius:8px;overflow:auto}
+
+    /* Botão voltar ao topo */
+    #topoBtn{
+      position:fixed;
+      right:20px;
+      bottom:20px;
+      background:var(--accent);
+      color:#042a2a;
+      border:none;
+      padding:12px 14px;
+      border-radius:10px;
+      cursor:pointer;
+      font-weight:700;
+      box-shadow:0 6px 18px rgba(2,6,23,0.6);
+    }
+
+    @media(max-width:920px){
+      .banner{grid-template-columns:1fr; padding:20px}
+      .visual{height:180px}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- âncora de topo -->
+  <div id="topo"></div>
+
+  <div class="wrap">
+    <div class="banner">
+      <div class="hero">
+        <h1>Bengala Inteligente</h1>
+        <p>Sistema com Arduino, sensores e alertas para navegação segura.</p>
+
+        <div class="controls">
+          <button class="btn" onclick="location.href='#arduino'">Como funciona o Arduino</button>
+          <button class="btn ghost" onclick="location.href='#bengala'">Como fazer a Bengala Inteligente</button>
+        </div>
+      </div>
+
+      <div class="visual" aria-hidden="false">
+        <div>
+          <h2>Faculdade Santíssimo Sacramento</h2>
+          <p style="margin-top:12px;">
+            <strong>Autores do Projeto:</strong><br>
+            Adley Franciel Leal Pereira dos Santos<br>
+            Jaime da Silva<br>
+            João Henrique<br>
+            Luis Gustavo
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEÇÃO: Arduino -->
+  <section id="arduino" aria-labelledby="arduinoTitle">
+    <h2 id="arduinoTitle">🔌 Como funciona o Arduino?</h2>
+
+    <p>O Arduino é uma plataforma de prototipagem eletrônica formada por uma placa controladora (hardware) e um ambiente de programação (software). Ele foi criado para facilitar a vida de quem quer aprender eletrônica e programação de forma simples e prática.</p>
+
+    <hr>
+
+    <h3>🔌 O que é o Arduino?</h3>
+    <p>É uma placa com um microcontrolador (um chip que funciona como o "cérebro"), capaz de receber e enviar sinais, controlar dispositivos e executar comandos que você programa no computador.</p>
+
+    <hr>
+
+    <h3>🛠️ Para que ele serve?</h3>
+
+    <p><strong>✅ Ler sensores</strong></p>
+    <ul>
+      <li>Temperatura</li>
+      <li>Luz</li>
+      <li>Movimento (PIR)</li>
+      <li>Umidade</li>
+      <li>Distância (ultrassônico)</li>
+    </ul>
+
+    <p><strong>✅ Controlar atuadores</strong></p>
+    <ul>
+      <li>LEDs</li>
+      <li>Motores</li>
+      <li>Relés</li>
+      <li>Buzzers</li>
+      <li>Displays</li>
+    </ul>
+
+    <p><strong>✅ Automatizar tarefas</strong></p>
+    <ul>
+      <li>Acender luz automaticamente</li>
+      <li>Fazer um alarme tocar</li>
+      <li>Medir distância e acionar LEDs</li>
+      <li>Criar sistemas de irrigação automática</li>
+    </ul>
+
+    <p><strong>✅ Criar projetos completos</strong></p>
+    <ul>
+      <li>Robôs</li>
+      <li>Carrinhos controlados</li>
+      <li>Estações meteorológicas</li>
+      <li>Sistemas de segurança</li>
+      <li>Casas inteligentes (IoT)</li>
+    </ul>
+
+    <hr>
+
+    <h3>👨‍💻 Por que o Arduino é tão usado?</h3>
+    <p>Porque ele é:</p>
+    <ul>
+      <li>Fácil de aprender</li>
+      <li>Barato</li>
+      <li>Tem muitas bibliotecas prontas</li>
+      <li>Tem milhares de tutoriais</li>
+      <li>Funciona bem para iniciantes e avançados</li>
+    </ul>
+  </section>
+
+  <!-- SEÇÃO: Bengala Inteligente -->
+  <section id="bengala" aria-labelledby="bengalaTitle">
+    <h2 id="bengalaTitle">🦯 Como fazer a Bengala Inteligente</h2>
+
+    <h3>O que é uma Bengala Inteligente?</h3>
+    <p>É uma bengala comum que ganha funções eletrônicas para ajudar pessoas com deficiência visual. Ela usa sensores e o Arduino para:</p>
+    <ul>
+      <li>✅ Detectar obstáculos</li>
+      <li>✅ Alertar com som (buzzer) ou vibração</li>
+      <li>✅ Tornar a locomoção mais segura</li>
+      <li>✅ Evitar colisões e quedas</li>
+    </ul>
+    <p>Ela basicamente “enxerga” o que está na frente usando sensores.</p>
+
+    <hr>
+
+    <h3>🎯 Para que serve?</h3>
+    <p>A bengala inteligente serve para:</p>
+    <ul>
+      <li>Avisar sobre obstáculos à frente</li>
+      <li>Detectar buracos, paredes ou objetos baixos/altos</li>
+      <li>Aumentar a segurança na rua</li>
+      <li>Complementar a bengala tradicional</li>
+    </ul>
+    <p>Ela é muito usada em projetos escolares, feiras de ciências e iniciação à robótica.</p>
+
+    <hr>
+
+    <h3>🧰 Componentes necessários</h3>
+    <p>Para montar uma bengala inteligente simples, você usa:</p>
+    <ul>
+      <li>1 Arduino Uno ou Nano</li>
+      <li>1 Sensor Ultrassônico HC-SR04</li>
+      <li>1 Buzzer (ou motor vibratório)</li>
+      <li>1 Protoboard (opcional)</li>
+      <li>Jumpers</li>
+      <li>1 Bateria 9V + conector</li>
+    </ul>
+
+    <hr>
+
+    <h3>🔌 Como funciona?</h3>
+    <ol>
+      <li>O sensor ultrassônico envia ondas sonoras.</li>
+      <li>Essas ondas batem no obstáculo e voltam.</li>
+      <li>O Arduino calcula a distância.</li>
+      <li>Se o objeto estiver muito perto, o Arduino ativa o buzzer (som) ou o motor vibratório (vibração).</li>
+      <li>A pessoa é avisada que há um obstáculo.</li>
+    </ol>
+
+    <hr>
+
+    <h3>🛠️ Passo a passo para montar a bengala inteligente</h3>
+
+    <h4>1️⃣ Conexões do sensor ultrassônico</h4>
+    <p>VCC → 5V<br>GND → GND<br>TRIG → pino 9<br>ECHO → pino 8</p>
+
+    <h4>2️⃣ Conexões do buzzer</h4>
+    <p>Pino positivo → pino 7<br>Pino negativo → GND</p>
+    <p>(Se preferir vibração, basta trocar o buzzer por um motor vibratório + transistor)</p>
+
+    <h4>3️⃣ Código base (simples e funcional)</h4>
+    <pre>
+#define TRIG 9
+#define ECHO 8
+#define BUZZER 7
+
+void setup() {
+  pinMode(TRIG, OUTPUT);
+  pinMode(ECHO, INPUT);
+  pinMode(BUZZER, OUTPUT);
+  Serial.begin(9600);
+}
+
+void loop() {
+  long duracao, distancia;
+
+  digitalWrite(TRIG, LOW);
+  delayMicroseconds(2);
+  digitalWrite(TRIG, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(TRIG, LOW);
+
+  duracao = pulseIn(ECHO, HIGH);
+  distancia = duracao * 0.034 / 2; // cálculo da distância
+
+  if (distancia < 50) {
+    digitalWrite(BUZZER, HIGH);
+  } else {
+    digitalWrite(BUZZER, LOW);
+  }
+
+  Serial.println(distancia);
+  delay(100);
+}
+    </pre>
+
+    <hr>
+
+    <h3>🧪 Testando</h3>
+    <p>Quando o objeto estiver a menos de 50 cm, o buzzer vai apitar. Você pode alterar a distância, trocar o buzzer por vibração ou até adicionar LEDs.</p>
+
+    <hr>
+
+    <h3>📦 Como montar na bengala?</h3>
+    <ul>
+      <li>Cole o sensor ultrassônico na ponta da bengala (virado para frente).</li>
+      <li>Fixe o Arduino e a bateria no cabo da bengala.</li>
+      <li>Passe os fios por dentro ou por fora com abraçadeiras.</li>
+    </ul>
+
+    <hr>
+
+    <h3>🚀 Melhorias que você pode adicionar (opcional)</h3>
+    <ul>
+      <li>Vibração ao invés de som (mais discreto)</li>
+      <li>Aviso por intensidade (quanto mais perto, mais forte)</li>
+      <li>LEDs indicadores</li>
+      <li>Sensor para detectar buracos (virado para baixo)</li>
+      <li>Módulo GPS ou Bluetooth</li>
+    </ul>
+
+  </section>
+
+  <!-- botão voltar ao topo -->
+  <button id="topoBtn" onclick="location.href='#topo'">↑ Topo</button>
+
+</body>
+</html>
